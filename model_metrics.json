@@ -1,0 +1,41 @@
+{
+  "best_model": "Random Forest Regressor",
+  "feature_columns": [
+    "season",
+    "holiday",
+    "workingday",
+    "weather",
+    "temp",
+    "atemp",
+    "humidity",
+    "windspeed",
+    "year",
+    "month",
+    "day",
+    "dayofweek",
+    "hour"
+  ],
+  "windspeed_median_imputation": 12.998,
+  "evaluation": [
+    {
+      "Model": "Linear Regression (Tuned)",
+      "Train_MAE": 62.7389,
+      "Test_MAE": 98.3663,
+      "Train_RMSE": 89.0341,
+      "Test_RMSE": 131.1901,
+      "Train_R2": 0.7138,
+      "Test_R2": 0.6365,
+      "Gap_R2": 0.0773
+    },
+    {
+      "Model": "Random Forest Regressor (Tuned)",
+      "Train_MAE": 11.5727,
+      "Test_MAE": 48.2571,
+      "Train_RMSE": 19.369,
+      "Test_RMSE": 74.9678,
+      "Train_R2": 0.9865,
+      "Test_R2": 0.8813,
+      "Gap_R2": 0.1052
+    }
+  ]
+}
